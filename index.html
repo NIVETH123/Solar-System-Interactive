@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond The Orbit | Space Experience</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars" id="stars"></div>
+
+    <header>
+        <a class="logo" href="#">BEYOND<span>.</span></a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#universe">Universe</a>
+            <a href="#discover">Discover</a>
+        </nav>
+        <span class="live">● LIVE EXPERIENCE</span>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <p class="eyebrow">A JOURNEY THROUGH SPACE</p>
+            <h1>Explore the <span>Unknown.</span></h1>
+            <p class="intro">
+                Discover the beauty of our solar system.
+                Every planet has a story waiting to be explored.
+            </p>
+            <a href="#universe" class="explore">EXPLORE UNIVERSE ↗</a>
+        </section>
+
+        <section class="universe" id="universe">
+            <div class="section-heading">
+                <p>OUR SOLAR SYSTEM</p>
+                <h2>Beyond the Stars</h2>
+            </div>
+
+            <div class="solar-system">
+                <div class="sun"></div>
+
+                <div class="orbit orbit-mercury">
+                    <button class="planet mercury" data-name="Mercury"
+                    data-info="The smallest planet in our solar system."></button>
+                </div>
+
+                <div class="orbit orbit-venus">
+                    <button class="planet venus" data-name="Venus"
+                    data-info="A world with an extremely hot atmosphere."></button>
+                </div>
+
+                <div class="orbit orbit-earth">
+                    <button class="planet earth" data-name="Earth"
+                    data-info="Our home planet, the only known world with life."></button>
+                </div>
+
+                <div class="orbit orbit-mars">
+                    <button class="planet mars" data-name="Mars"
+                    data-info="The Red Planet, known for its dusty surface."></button>
+                </div>
+
+                <div class="orbit orbit-jupiter">
+                    <button class="planet jupiter" data-name="Jupiter"
+                    data-info="The largest planet in our solar system."></button>
+                </div>
+
+                <div class="orbit orbit-saturn">
+                    <button class="planet saturn" data-name="Saturn"
+                    data-info="A giant planet famous for its beautiful rings."></button>
+                </div>
+
+                <div class="orbit orbit-uranus">
+                    <button class="planet uranus" data-name="Uranus"
+                    data-info="An ice giant that rotates on its side."></button>
+                </div>
+
+                <div class="orbit orbit-neptune">
+                    <button class="planet neptune" data-name="Neptune"
+                    data-info="A distant, deep-blue planet with powerful winds."></button>
+                </div>
+            </div>
+
+            <div class="planet-info" id="planetInfo">
+                <p>SELECT A PLANET</p>
+                <h2 id="planetName">The Universe Awaits</h2>
+                <span id="planetDescription">
+                    Click any planet to discover its story.
+                </span>
+            </div>
+        </section>
+
+        <section class="discover" id="discover">
+            <p>LOOK BEYOND WHAT YOU KNOW</p>
+            <h2>There is a whole universe<br> waiting to be explored.</h2>
+        </section>
+    </main>
+
+    <footer>
+        <p>BEYOND THE ORBIT © 2026 | Made with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
